@@ -1,5 +1,7 @@
 # Go Chat Application
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 This is a chat application built with Go, featuring both a WebSocket-based web interface and a TCP-based console client/server. It also includes a separate user authentication module.
 
 ## Features
